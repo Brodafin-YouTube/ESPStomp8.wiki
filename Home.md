@@ -1,0 +1,9 @@
+Welcome to the ESPStomp8 wiki! Called STOMP for short, this project began with the realization that commercial product prices allow the manufacturer to make a reasonable profit, which the purchaser pays.  For those who enjoy making (and saving money), the STOMP can be built for less than a third of the commercial price - and with double the functionality.  The tradeoff is that you have to 3D print several STLs, do a minimal amount of woodworking (with basic tools), and downolad the STOMP's sketch into the microprocessor.  Since all details for each of these steps is provided in the YouTube video at  https://youtu.be/xr_I2tv7yJs those with desire to take on the project can do so with little to no risk.
+
+STOMP uses an ESP-32 WROOM and the compiled code ESPSTOMP8. The code includes eight embedded hex PCM data array elements (samples), which are played using the command: playAudioDAC(audioFiles[counter1], audioSizes[counter1] within the ESPStomp8 sketch.
+
+STOMP has a flapper on the left and right stomp pads (essentially a trigger switch that you activate with your foot), a left and right sample selection flapper, and an OLED display showing the currently selected left and right sample names.  With this arrangement, it is easy to select any of the eight samples for either/both stomp pad.
+
+The hardware is powered by 5vDC using a standard phone charging block connected to a matching charging cable with an appropriate USB male that mates with the ESP-32.
+
+The ESPStomp8 sketch includes eight samples from the classic Linn drum collection, plus an excellent representation of a classic piezo-based stomp pad.  Any of the eight samples can be reprogrammed in about three minutes with the extant USB cable connected to a computer containing an Arduino IDE (the YouTube video goes through the process in detail).  Aside from the stomp and select switches, the hardware has only one other control.. a volume control.
